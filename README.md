@@ -5,7 +5,7 @@ This repository contains supplementary results for the master's thesis **Structu
 **Author:** [Muhammad Asad Lal](https://asadlal.tech/)  
 **Supervised by:** [Professor Bo Huang](https://huang-njust.github.io/)
 
-> **Notice:** This repository is provided solely for thesis review. Any use, reproduction, or distribution of its contents for other purposes requires prior permission from the thesis author. For inquiries or permission requests, please contact [asad@njust.edu.cn](mailto:asad@njust.edu.cn).
+> **Notice:** This repository is provided for thesis review. Any use, reproduction, or distribution of its contents for other purposes requires prior permission from the thesis author. For inquiries or permission requests, please contact [asad@njust.edu.cn](mailto:asad@njust.edu.cn).
 
 The results are organized by chapter. [FIM](#chapter-3--fim) covers the Father-Inspired Metaheuristic. [AFRC-SHADE](#chapter-4--afrc-shade) covers Augmented Forman-Ricci Curvature-Guided SHADE and its application to multilevel Otsu thresholding of fundus images.
 
