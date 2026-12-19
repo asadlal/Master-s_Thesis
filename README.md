@@ -58,4 +58,4 @@ The experiment evaluates threshold selection and image reconstruction. It does n
 
 ## 📧 Contact
 
-For questions about the supplementary material, contact [asad@njust.edu.cn](mailto:asad@njust.edu.cn) or [huangbo@njust.edu.cn](mailto:huangbo@njust.edu.cn).
+For any questions about the thesis or supplementary material, please contact [asad@njust.edu.cn](mailto:asad@njust.edu.cn).
